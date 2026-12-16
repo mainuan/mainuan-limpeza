@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.mainuan.limpeza</id>
+  <pkgname>mainuan-limpeza</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>MAINUAN LIMPEZA</name>
+  <summary>Limpeza e manutenção do sistema</summary>
+  <summary xml:lang="en">System cleaner and maintenance tool</summary>
+  <summary xml:lang="pt_BR">Limpeza e manutenção do sistema</summary>
+  <summary xml:lang="es">Limpieza y mantenimiento del sistema</summary>
+  <summary xml:lang="fr">Nettoyage et maintenance du système</summary>
+  <description>
+    <p>Analisa o espaço que pode ser recuperado e mostra uma pré-visualização clara antes de remover seja o que for: lixo, cache, Flatpak, aplicações, temporários, cache APT, pacotes órfãos, configuração residual, restos de programas, registos, kernels, snapshots, drivers, firmware, idiomas e documentação.</p>
+    <p xml:lang="en">Scans for reclaimable space and shows a clear preview before anything is removed: trash, cache, Flatpak, apps, temporary files, APT cache, orphaned packages, residual configuration, leftover program data, logs, kernels, snapshots, drivers, firmware, languages and documentation.</p>
+  </description>
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+  <launchable type="desktop-id">mainuan-limpeza.desktop</launchable>
+  <provides>
+    <binary>mainuan-limpeza</binary>
+  </provides>
+  <developer id="org.mainuan">
+    <name>David Caixinha</name>
+  </developer>
+  <releases>
+    <release version="2.0.0" date="2026-12-16"/>
+    <release version="1.0.1" date="2026-12-15"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

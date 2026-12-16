@@ -1,0 +1,18 @@
+Package: mainuan-limpeza
+Version: 2.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyside6.qtcore | python3-pyqt5, python3-pyside6.qtgui | python3-pyqt5, python3-pyside6.qtwidgets | python3-pyqt5, python3-pyside6.qtnetwork | python3-pyqt5, pkexec | policykit-1, apt, dpkg, systemd, pciutils, usbutils, kmod
+Recommends: flatpak, libglib2.0-bin, libnotify-bin, iso-codes, initramfs-tools | dracut
+Suggests: timeshift | snapper, dkms
+Maintainer: David Caixinha <noreply@mainuan.local>
+Description: MAINUAN LIMPEZA - limpeza e manutenção do sistema
+ Analisa o espaço que pode ser recuperado e mostra uma pré-visualização clara
+ de tudo antes de remover: lixo, cache do utilizador, runtimes Flatpak sem uso,
+ aplicações instaladas, ficheiros temporários, cache APT, pacotes órfãos,
+ configuração residual, restos de programas, registos do journald, kernels
+ antigos, snapshots do Timeshift e do Snapper, drivers e firmware sem uso,
+ idiomas e documentação. Inclui um resumo com o estado do sistema, o espaço em
+ disco por pasta, histórico com recibos e avisos opcionais. Uma versão básica
+ faz uma limpeza padrão com um clique.

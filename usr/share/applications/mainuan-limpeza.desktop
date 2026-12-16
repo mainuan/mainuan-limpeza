@@ -1,0 +1,30 @@
+[Desktop Entry]
+Type=Application
+Name=MAINUAN LIMPEZA
+GenericName=Limpeza do sistema
+GenericName[en]=System cleaner
+GenericName[pt_BR]=Limpeza do sistema
+GenericName[es]=Limpiador del sistema
+GenericName[fr]=Nettoyeur de système
+Comment=Analisa e limpa o sistema com uma pré-visualização clara antes de remover seja o que for
+Comment[en]=Scans and cleans the system with a clear preview before anything is removed
+Comment[pt_BR]=Analisa e limpa o sistema com uma prévia clara antes de remover qualquer coisa
+Comment[es]=Analiza y limpia el sistema con una vista previa clara antes de borrar nada
+Comment[fr]=Analyse et nettoie le système avec un aperçu clair avant toute suppression
+Exec=mainuan-limpeza
+TryExec=mainuan-limpeza
+Icon=mainuan-limpeza
+Terminal=false
+Categories=System;Settings;
+Keywords=limpeza;limpar;cache;lixo;kernel;flatpak;apt;temporarios;idiomas;firmware;drivers;snapshots;clean;cleaner;cleanup;disk;
+StartupNotify=true
+StartupWMClass=mainuan-limpeza
+Actions=basico;
+
+[Desktop Action basico]
+Name=Versão básica
+Name[en]=Basic version
+Name[pt_BR]=Versão básica
+Name[es]=Versión básica
+Name[fr]=Version de base
+Exec=mainuan-limpeza --basico

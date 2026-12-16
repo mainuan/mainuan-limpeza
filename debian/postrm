@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+rm -rf /usr/lib/mainuan-limpeza/__pycache__ 2>/dev/null || true
+rm -rf /usr/lib/mainuan-limpeza/scanner 2>/dev/null || true
+rmdir /usr/lib/mainuan-limpeza/locales /usr/lib/mainuan-limpeza 2>/dev/null || true
+exit 0
